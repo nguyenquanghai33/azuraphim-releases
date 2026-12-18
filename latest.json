@@ -1,0 +1,14 @@
+{
+    "version":  "1.1.0",
+    "buildNumber":  2,
+    "tag":  "v1.1.0-b2",
+    "changelog":  "- Thêm tính năng tự động cập nhật OTA ngay trong ứng dụng (Android tải \u0026 cài đè APK trực tiếp; iOS hỗ trợ tải file IPA và nguồn SideStore / AltStore)\n- Đồng bộ chữ ký phát hành APK giúp cập nhật không mất lịch sử xem \u0026 yêu thích\n- Giao diện Liquid Glass nổi toàn app, tự tua lịch sử xem \u0026 ngắt âm thanh tức thì khi thoát",
+    "apkUrl":  "https://github.com/nguyenquanghai33/azuraphim-releases/releases/download/v1.1.0-b2/AzuraPhim-Android.apk",
+    "ipaUrl":  "https://github.com/nguyenquanghai33/azuraphim-releases/releases/download/v1.1.0-b2/AzuraPhim-iOS.ipa",
+    "apkSizeBytes":  98859211,
+    "ipaSizeBytes":  15181411,
+    "altStoreSourceUrl":  "https://raw.githubusercontent.com/nguyenquanghai33/azuraphim-releases/main/altstore.json",
+    "releasesPageUrl":  "https://github.com/nguyenquanghai33/azuraphim-releases/releases/tag/v1.1.0-b2",
+    "publishedAt":  "2026-12-18T10:51:49+07:00",
+    "mandatory":  false
+}
