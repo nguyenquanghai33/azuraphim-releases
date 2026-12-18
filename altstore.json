@@ -13,6 +13,15 @@
                      "tintColor":  "#F43F5E",
                      "versions":  [
                                       {
+                                          "version":  "1.1.1",
+                                          "buildVersion":  "3",
+                                          "date":  "2026-12-18T04:21:10Z",
+                                          "localizedDescription":  "- Sửa lỗi chữ logo AZURAPHIM trên thanh tiêu đề Trang chủ bị cắt chữ trên màn hình điện thoại hẹp\n- Xóa nút chọn nguồn KKPhim ở Trang chủ để thanh tiêu đề gọn, thoáng và cân đối hơn (vẫn đổi nguồn được trong Cài đặt và trình phát)",
+                                          "downloadURL":  "https://github.com/nguyenquanghai33/azuraphim-releases/releases/download/v1.1.1-b3/AzuraPhim-iOS.ipa",
+                                          "size":  15163068,
+                                          "minOSVersion":  "15.0"
+                                      },
+                                      {
                                           "version":  "1.1.0",
                                           "buildVersion":  "2",
                                           "date":  "2026-12-18T03:51:49Z",
