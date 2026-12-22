@@ -13,6 +13,15 @@
                      "tintColor":  "#F43F5E",
                      "versions":  [
                                       {
+                                          "version":  "1.2.0",
+                                          "buildVersion":  "4",
+                                          "date":  "2026-12-22T09:27:36Z",
+                                          "localizedDescription":  "- Thêm Picture-in-Picture (PiP) cho phiên bản iOS (hỗ trợ cả nút bấm PiP lẫn tự động thu nhỏ khi vuốt về Màn hình chính)\n- Tích hợp Apple AVPlayer + AVPictureInPictureController cho nguồn HLS/MP4 trên iOS (tự fallback về media_kit nếu gặp định dạng đặc biệt) và hỗ trợ PiP WebKit cho nguồn embed VSMOV\n- Kích hoạt UIBackgroundModes audio và AVAudioSession moviePlayback trên iOS để phát nền PiP mượt mà \u0026 ngắt âm thanh ngay khi đóng PiP hoặc thoát trình phát",
+                                          "downloadURL":  "https://github.com/nguyenquanghai33/azuraphim-releases/releases/download/v1.2.0-b4/AzuraPhim-iOS.ipa",
+                                          "size":  15199813,
+                                          "minOSVersion":  "15.0"
+                                      },
+                                      {
                                           "version":  "1.1.1",
                                           "buildVersion":  "3",
                                           "date":  "2026-12-18T04:21:10Z",
